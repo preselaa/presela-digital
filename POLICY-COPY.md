@@ -30,7 +30,7 @@ Hosting, domains, platform accounts, software subscriptions and third-party fees
 
 ### Questions
 
-Email support@preseladigital.com with Presela Digital in the subject line for questions about an existing or proposed project.
+Email preseladigital@gmail.com with Presela Digital in the subject line for questions about an existing or proposed project.
 
 ---
 
@@ -102,7 +102,7 @@ Project changes require mutual agreement. Contact us to resolve any concern. App
 
 ### Contact
 
-Questions about these terms may be sent to support@preseladigital.com with Presela Digital in the subject line.
+Questions about these terms may be sent to preseladigital@gmail.com with Presela Digital in the subject line.
 
 ---
 
@@ -138,7 +138,7 @@ You may request access, correction or deletion of your information, subject to a
 
 ### Updates and contact
 
-Material changes will be posted on this page with a revised effective date. We do not implement a specific response to Do Not Track signals and do not knowingly allow third-party advertising tracking scripts on this site. Email support@preseladigital.com (subject: Presela Digital privacy) to request review, correction or deletion of information you provided, subject to applicable law.
+Material changes will be posted on this page with a revised effective date. We do not implement a specific response to Do Not Track signals and do not knowingly allow third-party advertising tracking scripts on this site. Email preseladigital@gmail.com (subject: Presela Digital privacy) to request review, correction or deletion of information you provided, subject to applicable law.
 
 ---
 
@@ -166,7 +166,7 @@ If payment is overdue, we may pause work after notifying the client, subject to 
 
 ### Refunds and questions
 
-See our refund and cancellation policy. Email support@preseladigital.com with Presela Digital in the subject line and include your project or invoice reference.
+See our refund and cancellation policy. Email preseladigital@gmail.com with Presela Digital in the subject line and include your project or invoice reference.
 
 ---
 
@@ -238,7 +238,7 @@ Rights to final deliverables, source files, reusable components and third-party 
 
 ### Reporting concerns
 
-Send a description of the material, location, basis of your concern and contact details to support@preseladigital.com with Presela Digital in the subject line. We will review the report and respond as appropriate.
+Send a description of the material, location, basis of your concern and contact details to preseladigital@gmail.com with Presela Digital in the subject line. We will review the report and respond as appropriate.
 
 ---
 
@@ -258,7 +258,7 @@ This website has not been independently certified against WCAG or any legal acce
 
 ### Feedback
 
-If you have difficulty using the site or need an alternate way to inquire, email support@preseladigital.com with Presela Digital in the subject line. Describe the page and the problem so we can review it.
+If you have difficulty using the site or need an alternate way to inquire, email preseladigital@gmail.com with Presela Digital in the subject line. Describe the page and the problem so we can review it.
 
 ---
 
@@ -282,4 +282,4 @@ Where a project requires processing personal data on behalf of a client, the par
 
 ### Project completion
 
-Return, deletion or retention of client data is governed by the written agreement and legal recordkeeping duties. Contact support@preseladigital.com to discuss a project’s data handling requirements.
+Return, deletion or retention of client data is governed by the written agreement and legal recordkeeping duties. Contact preseladigital@gmail.com to discuss a project’s data handling requirements.
