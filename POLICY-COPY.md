@@ -30,7 +30,7 @@ Hosting, domains, platform accounts, software subscriptions and third-party fees
 
 ### Questions
 
-Email support@presela.com with Presela Digital in the subject line for questions about an existing or proposed project.
+Email support@preseladigital.com with Presela Digital in the subject line for questions about an existing or proposed project.
 
 ---
 
@@ -74,7 +74,7 @@ General website and project terms for Presela Digital.
 
 ### Operator
 
-Presela Digital is a service offering operated by Presela LLC. These terms apply to use of this website and project inquiries; an accepted project is governed by its separate written agreement.
+Presela Digital is a service offering operated by Presela LLC, with registered business address at 30 N Gould St, Sheridan, WY 82801, United States. This is a registered address, not a representation of a staffed office. These terms apply to use of this website and project inquiries; an accepted project is governed by its separate written agreement.
 
 ### Services and estimates
 
@@ -102,7 +102,7 @@ Project changes require mutual agreement. Contact us to resolve any concern. App
 
 ### Contact
 
-Questions about these terms may be sent to support@presela.com with Presela Digital in the subject line.
+Questions about these terms may be sent to support@preseladigital.com with Presela Digital in the subject line.
 
 ---
 
@@ -114,7 +114,7 @@ Information handling for this project inquiry website.
 
 ### Who operates this site
 
-Presela LLC operates Presela Digital. This website presents proposed digital services and a project inquiry workflow.
+Presela LLC operates Presela Digital. Its registered business address is 30 N Gould St, Sheridan, WY 82801, United States. This website presents proposed digital services and a project inquiry workflow.
 
 ### Information you provide
 
@@ -138,7 +138,7 @@ You may request access, correction or deletion of your information, subject to a
 
 ### Updates and contact
 
-Material changes will be posted on this page with a revised effective date. We do not implement a specific response to Do Not Track signals and do not knowingly allow third-party advertising tracking scripts on this site. Email support@presela.com (subject: Presela Digital privacy) to request review, correction or deletion of information you provided, subject to applicable law.
+Material changes will be posted on this page with a revised effective date. We do not implement a specific response to Do Not Track signals and do not knowingly allow third-party advertising tracking scripts on this site. Email support@preseladigital.com (subject: Presela Digital privacy) to request review, correction or deletion of information you provided, subject to applicable law.
 
 ---
 
@@ -166,7 +166,7 @@ If payment is overdue, we may pause work after notifying the client, subject to 
 
 ### Refunds and questions
 
-See our refund and cancellation policy. Email support@presela.com with Presela Digital in the subject line and include your project or invoice reference.
+See our refund and cancellation policy. Email support@preseladigital.com with Presela Digital in the subject line and include your project or invoice reference.
 
 ---
 
@@ -238,7 +238,7 @@ Rights to final deliverables, source files, reusable components and third-party 
 
 ### Reporting concerns
 
-Send a description of the material, location, basis of your concern and contact details to support@presela.com with Presela Digital in the subject line. We will review the report and respond as appropriate.
+Send a description of the material, location, basis of your concern and contact details to support@preseladigital.com with Presela Digital in the subject line. We will review the report and respond as appropriate.
 
 ---
 
@@ -258,7 +258,7 @@ This website has not been independently certified against WCAG or any legal acce
 
 ### Feedback
 
-If you have difficulty using the site or need an alternate way to inquire, email support@presela.com with Presela Digital in the subject line. Describe the page and the problem so we can review it.
+If you have difficulty using the site or need an alternate way to inquire, email support@preseladigital.com with Presela Digital in the subject line. Describe the page and the problem so we can review it.
 
 ---
 
@@ -282,4 +282,4 @@ Where a project requires processing personal data on behalf of a client, the par
 
 ### Project completion
 
-Return, deletion or retention of client data is governed by the written agreement and legal recordkeeping duties. Contact support@presela.com to discuss a project’s data handling requirements.
+Return, deletion or retention of client data is governed by the written agreement and legal recordkeeping duties. Contact support@preseladigital.com to discuss a project’s data handling requirements.
